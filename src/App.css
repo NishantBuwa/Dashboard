@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.recharts-layer.recharts-pie,
+.recharts-sector:focus {
+    outline: none !important;
+}
+svg:focus, g:focus {
+    outline: none;
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "date": "2025-01-05",
+    "salesRep": "Alice",
+    "client": "Company A",
+    "product": "Product X",
+    "unitsSold": 10,
+    "revenue": 2000,
+    "target": 2500
+  },
+  {
+    "date": "2025-01-12",
+    "salesRep": "Bob",
+    "client": "Company B",
+    "product": "Product Y",
+    "unitsSold": 5,
+    "revenue": 1500,
+    "target": 1200
+  },
+  {
+    "date": "2025-01-20",
+    "salesRep": "Charlie",
+    "client": "Company C",
+    "product": "Product Z",
+    "unitsSold": 8,
+    "revenue": 3200,
+    "target": 3000
+  },
+  {
+    "date": "2025-02-03",
+    "salesRep": "Alice",
+    "client": "Company A",
+    "product": "Product X",
+    "unitsSold": 12,
+    "revenue": 2400,
+    "target": 2200
+  },
+  {
+    "date": "2025-02-15",
+    "salesRep": "Bob",
+    "client": "Company B",
+    "product": "Product Y",
+    "unitsSold": 15,
+    "revenue": 4500,
+    "target": 4000
+  },
+  {
+    "date": "2025-02-22",
+    "salesRep": "Charlie",
+    "client": "Company F",
+    "product": "Product Z",
+    "unitsSold": 6,
+    "revenue": 1800,
+    "target": 2000
+  },
+  {
+    "date": "2025-03-02",
+    "salesRep": "Alice",
+    "client": "Company D",
+    "product": "Product X",
+    "unitsSold": 20,
+    "revenue": 5000,
+    "target": 4800
+  },
+  {
+    "date": "2025-03-10",
+    "salesRep": "Bob",
+    "client": "Company H",
+    "product": "Product Y",
+    "unitsSold": 7,
+    "revenue": 2100,
+    "target": 2500
+  },
+  {
+    "date": "2025-04-18",
+    "salesRep": "Charlie",
+    "client": "Company B",
+    "product": "Product Z",
+    "unitsSold": 10,
+    "revenue": 4000,
+    "target": 3500
+  },
+  {
+    "date": "2025-04-25",
+    "salesRep": "Alice",
+    "client": "Company C",
+    "product": "Product X",
+    "unitsSold": 18,
+    "revenue": 3600,
+    "target": 3000
+  }
+]

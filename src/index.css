@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Cinzel-black';
+  src: url('./assets/Cinzel-Black.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Cinzel-bold';
+  src: url('./assets/Cinzel-Bold.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@theme {
+  --font-custom1: "Cinzel-black", sans-serif;
+  --font-custom2: "Cinzel-bold", sans-serif;
+}
